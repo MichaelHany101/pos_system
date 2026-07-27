@@ -1,0 +1,223 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Codra Solutions",
+  "@appTitle": {"description": "App name shown in the home AppBar and window title"},
+
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "edit": "Edit",
+  "refresh": "Refresh",
+
+  "loginEmployeeTab": "Employee",
+  "loginAdminTab": "Admin",
+  "loginAdminEmailLabel": "Admin Email",
+  "loginEmployeeEmailLabel": "Employee Email",
+  "loginPasswordLabel": "Password",
+  "loginContinueButton": "Continue",
+
+  "posAdminProductsTooltip": "Admin products",
+  "posReturnsTooltip": "Returns",
+  "posSalesHistoryTooltip": "Sales history",
+  "posRefreshProductsTooltip": "Refresh products",
+  "posLogoutTooltip": "Logout",
+  "posMoreTooltip": "More",
+  "posSettingsTooltip": "Settings",
+  "posProceedToCheckout": "Proceed to Checkout",
+  "posMetricProducts": "Products",
+  "posMetricCartItems": "Cart items",
+  "posMetricRevenue": "Revenue",
+  "posMetricProfit": "Profit",
+  "posProductCatalogTitle": "Product Catalog",
+  "posSearchHint": "Search products or barcode",
+  "posNoMatchingProducts": "No matching products.",
+  "posAllCategories": "All",
+
+  "cartTitle": "Current Sale",
+  "cartClearTooltip": "Clear cart",
+  "cartDecreaseQtyTooltip": "Decrease quantity",
+  "cartIncreaseQtyTooltip": "Increase quantity",
+  "cartEmpty": "Cart is empty",
+  "cartSubtotal": "Subtotal",
+  "cartTax": "Tax 14%",
+  "cartProfit": "Profit",
+  "cartTotal": "Total",
+  "cartCash": "Cash",
+  "cartCard": "Card",
+  "cartCheckoutButton": "Checkout",
+  "cartLineCostProfit": "Cost {cost} • Profit {profit}",
+  "@cartLineCostProfit": {
+    "placeholders": {"cost": {"type": "String"}, "profit": {"type": "String"}}
+  },
+  "cartSaleSaved": "Sale #{saleId} saved.",
+  "@cartSaleSaved": {
+    "placeholders": {"saleId": {"type": "int"}}
+  },
+
+  "productAddToCartTooltip": "Add to cart",
+  "productCostProfit": "Cost {cost} • Profit {profit}",
+  "@productCostProfit": {
+    "placeholders": {"cost": {"type": "String"}, "profit": {"type": "String"}}
+  },
+  "productStockLeft": "{count} left",
+  "@productStockLeft": {
+    "placeholders": {"count": {"type": "int"}}
+  },
+
+  "adminConsoleTitle": "Admin Console",
+  "adminTabCategories": "Categories",
+  "adminTabProducts": "Products",
+  "adminTabEmployees": "Employees",
+
+  "adminAddCategory": "Add Category",
+  "adminEditCategoryTooltip": "Edit category",
+  "adminDeleteCategoryTooltip": "Delete category",
+  "adminCategoryProductCount": "{count} product(s)",
+  "@adminCategoryProductCount": {
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "adminNoProductsInCategory": "No products in this category.",
+  "adminAddCategoryDialogTitle": "Add Category",
+  "adminEditCategoryDialogTitle": "Edit Category",
+  "adminCategoryNameLabel": "Category name",
+  "adminDeleteCategoryConfirmTitle": "Delete {name}?",
+  "@adminDeleteCategoryConfirmTitle": {
+    "placeholders": {"name": {"type": "String"}}
+  },
+  "adminDeleteCategoryConfirmBody": "This deletes the category and products inside it.",
+
+  "adminAddProduct": "Add Product",
+  "adminEditProductTooltip": "Edit product",
+  "adminDeleteProductTooltip": "Delete product",
+  "adminProductSubtitle": "{category} • {barcode} • {stock} left",
+  "@adminProductSubtitle": {
+    "placeholders": {
+      "category": {"type": "String"},
+      "barcode": {"type": "String"},
+      "stock": {"type": "int"}
+    }
+  },
+  "adminProductProfitLabel": "Profit {profit}",
+  "@adminProductProfitLabel": {
+    "placeholders": {"profit": {"type": "String"}}
+  },
+  "adminAddProductDialogTitle": "Add Product",
+  "adminEditProductDialogTitle": "Edit Product",
+  "adminProductNameLabel": "Product name",
+  "adminBarcodeLabel": "Barcode",
+  "adminCategoryLabel": "Category",
+  "adminCostLabel": "Cost",
+  "adminSellingPriceLabel": "Selling price",
+  "adminStockLabel": "Stock",
+  "adminDeleteProductConfirmTitle": "Delete {name}?",
+  "@adminDeleteProductConfirmTitle": {
+    "placeholders": {"name": {"type": "String"}}
+  },
+  "adminDeleteProductConfirmBody": "This removes the product from the catalog.",
+
+  "adminCreateEmployeeAccount": "Create Employee Account",
+  "adminEditEmployeeTooltip": "Edit employee",
+  "adminDeleteEmployeeTooltip": "Delete employee",
+  "adminCreateEmployeeDialogTitle": "Create Employee",
+  "adminEditEmployeeDialogTitle": "Edit Employee",
+  "adminNameLabel": "Name",
+  "adminEmailLabel": "Email",
+  "adminPasswordLabel": "Password",
+  "adminDeleteEmployeeConfirmTitle": "Delete {name}?",
+  "@adminDeleteEmployeeConfirmTitle": {
+    "placeholders": {"name": {"type": "String"}}
+  },
+  "adminDeleteEmployeeConfirmBody": "This employee will no longer be able to sign in.",
+
+  "returnsTitle": "Returns",
+  "returnsRefreshTooltip": "Refresh",
+  "returnsNoSalesAvailable": "No sales available.",
+  "returnsNoReturnsYet": "No returns yet.",
+  "returnsSaleNumber": "Sale #{id}",
+  "@returnsSaleNumber": {
+    "placeholders": {"id": {"type": "int"}}
+  },
+  "returnsDatePaymentMethod": "{date} • {method}",
+  "@returnsDatePaymentMethod": {
+    "placeholders": {"date": {"type": "String"}, "method": {"type": "String"}}
+  },
+  "returnsAvailableCount": "{returnable} of {total} available to return",
+  "@returnsAvailableCount": {
+    "placeholders": {"returnable": {"type": "int"}, "total": {"type": "int"}}
+  },
+  "returnsReturnButton": "Return",
+  "returnsDialogTitle": "Return {productName}",
+  "@returnsDialogTitle": {
+    "placeholders": {"productName": {"type": "String"}}
+  },
+  "returnsQuantityLabel": "Quantity",
+  "returnsMaxHelper": "Max {max}",
+  "@returnsMaxHelper": {
+    "placeholders": {"max": {"type": "int"}}
+  },
+  "returnsReasonLabel": "Reason",
+  "returnsReasonDefault": "Customer return",
+  "returnsConfirmButton": "Confirm Return",
+  "returnsInvalidQuantity": "Invalid return quantity.",
+  "returnsRecordedSuccess": "Return recorded and stock restored.",
+  "returnsHistoryItemTitle": "{quantity} x {productName}",
+  "@returnsHistoryItemTitle": {
+    "placeholders": {"quantity": {"type": "int"}, "productName": {"type": "String"}}
+  },
+  "returnsHistoryItemSubtitle": "Sale #{saleId} • {date} • {reason}",
+  "@returnsHistoryItemSubtitle": {
+    "placeholders": {
+      "saleId": {"type": "int"},
+      "date": {"type": "String"},
+      "reason": {"type": "String"}
+    }
+  },
+
+  "salesHistoryTitle": "Last 60 Days Checkout",
+  "salesHistoryRefreshTooltip": "Refresh sales",
+  "salesHistoryNoSales": "No sales in the last 60 days.",
+  "salesHistoryCheckoutCount": "{count} checkout(s)",
+  "@salesHistoryCheckoutCount": {
+    "placeholders": {"count": {"type": "int"}}
+  },
+  "salesHistoryTaxLabel": "Tax {tax}",
+  "@salesHistoryTaxLabel": {
+    "placeholders": {"tax": {"type": "String"}}
+  },
+  "salesHistoryProfitLabel": "Profit {profit}",
+  "@salesHistoryProfitLabel": {
+    "placeholders": {"profit": {"type": "String"}}
+  },
+  "salesHistorySaleNumberDate": "Sale #{id} • {time}",
+  "@salesHistorySaleNumberDate": {
+    "placeholders": {"id": {"type": "int"}, "time": {"type": "String"}}
+  },
+  "salesHistorySaleSubtitle": "{method} • Tax {tax} • Profit {profit}",
+  "@salesHistorySaleSubtitle": {
+    "placeholders": {
+      "method": {"type": "String"},
+      "tax": {"type": "String"},
+      "profit": {"type": "String"}
+    }
+  },
+  "salesHistoryItemQuantityName": "{quantity} x {productName}",
+  "@salesHistoryItemQuantityName": {
+    "placeholders": {"quantity": {"type": "int"}, "productName": {"type": "String"}}
+  },
+
+  "settingsTitle": "Settings",
+  "settingsThemeSection": "Theme",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsThemeAuto": "Auto",
+  "settingsLanguageSection": "Language",
+  "settingsLanguageEnglish": "English",
+  "settingsLanguageArabic": "Arabic",
+  "settingsFontSizeSection": "Font size",
+  "settingsFontSizeSmall": "Small",
+  "settingsFontSizeMedium": "Medium",
+  "settingsFontSizeLarge": "Large",
+  "exportSales": "Sales Report",
+  "exportProducts": "Products Report"
+}
